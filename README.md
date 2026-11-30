@@ -1,75 +1,19 @@
 # Marwen Ben Khemis
 
-Full-stack engineer from Tunisia building operational products: POS systems, business dashboards, AI-assisted workflows, offline mobile apps, hardware integrations, and production infrastructure.
+I’m a product and software engineer based in Florianópolis, Brazil. I work with the people who run an operation to decide what to build, then stay hands-on through implementation, rollout, and production support.
 
-I like product engineering where the work touches real people and real constraints: cashiers, operators, managers, field hardware, unreliable networks, messy documents, background jobs, and systems that need to stay understandable when something fails.
+[Portfolio](https://marwenbk.github.io/) · [LinkedIn](https://www.linkedin.com/in/marwenbk/) · [Email](mailto:marwanbk2000@gmail.com)
 
-<p>
-  <a href="https://www.linkedin.com/in/marwen-ben-khemis-113809118"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://medium.com/@marwanbk2000"><img src="https://img.shields.io/badge/Medium-12100E?style=flat&logo=medium&logoColor=white" alt="Medium" /></a>
-  <a href="https://github.com/marwenbk/engineering-field-notes"><img src="https://img.shields.io/badge/Engineering_Field_Notes-111827?style=flat&logo=github&logoColor=white" alt="Engineering field notes" /></a>
-  <a href="mailto:marwanbk2000@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
+## Selected work
 
-## What I Build
+- **[caisse.tn](https://marwenbk.github.io/#caisse)** grew out of Makhbazti, the bakery ERP I founded. The Flutter point of sale works offline and the web back office helps shop owners manage products and sales. The platform has handled **20 million transactions**.
+- **[Karta](https://marwenbk.github.io/#karta)** is a customs operations platform. As Forward Deployed Engineer and later CTO, I mapped the business with the CEO and built workflows for document intake, operator review, and case processing. The platform processed **5,000+ cases** representing **USD 30 million in cumulative customs case value**.
+- **[Mizen](https://marwenbk.github.io/#mizen)** sends weights from existing shop scales directly into the sale.
+- **[Colinha](https://github.com/marwenbk/colinha)** builds Apple Wallet passes for everyday information on the phone. [Try it](https://colinha.xyz/en/)
+- **[Transimatique](https://marwenbk.github.io/#transimatique)** offers workflow consulting for transit and logistics teams in Côte d’Ivoire.
 
-| Area | What I care about |
-|---|---|
-| **Operational products** | Interfaces that help each role do the right next action, not generic dashboards that dump data |
-| **Retail and POS systems** | Offline checkout, sync queues, receipts, barcode scanners, weight scales, orders, inventory, and payments |
-| **AI-assisted workflows** | Model extraction where ambiguity exists, deterministic rules where business truth matters |
-| **Backend platforms** | Typed APIs, generated SDKs, event logs, background workers, reliable state transitions |
-| **Infrastructure** | CI/CD, Docker, PM2, Ansible, health checks, deployment scripts, monitoring, and recovery paths |
-
-## Current Public Work
-
-I am building a public writing repo around engineering lessons from private production work:
-
-[**engineering-field-notes**](https://github.com/marwenbk/engineering-field-notes)
-
-Topics include:
-
-- role-centered UX for big operational systems
-- human review as typed state
-- AI workflow boundaries
-- offline POS queue ownership
-- reliability beyond `/health`
-- shadow-run migrations
-- rollback judgment
-
-The repo uses synthetic examples only: no private screenshots, customer data, hostnames, credentials, raw payloads, or internal system names.
-
-## Product Taste
-
-The pattern I keep coming back to:
-
-- design around roles, not a vague generic user
-- make the next safe action obvious
-- keep model calls where ambiguity is real
-- prefer deterministic code when the input is structured
-- turn human review into typed, auditable state
-- make degraded states visible instead of hiding them behind fallbacks
-- treat generated SDKs and APIs as product surface
-- delete obsolete paths after parity is proven
-
-## Selected Systems
-
-| System | Signal |
-|---|---|
-| **POS ecosystem** | Flutter mobile, Nuxt dashboard, Node/PostgreSQL backend, generated SDKs, real-time sync, offline flows, receipt printers, barcode and scale integrations |
-| **AI document workflow** | OCR/model extraction, human review gates, typed snapshots, event logs, background workers, operator dashboards |
-| **Multi-tenant business platform** | WebAuthn/passkeys, TOTP, JWT auth, real-time inventory, Flutter clients, deployment automation |
-| **Public field notes** | Writing and visual assets that turn private engineering lessons into public-safe case studies |
-
-## Stack
-
-**Backend:** TypeScript, Node.js, Express, Python, FastAPI, PostgreSQL, MongoDB, Prisma  
-**Frontend:** Vue, Nuxt, Tailwind CSS, operational dashboards, workflow-heavy interfaces  
-**Mobile and edge:** Flutter, Dart, offline-first state, printers, scanners, scales  
-**Realtime:** Socket.IO, SSE, sync loops, background workers  
-**Infrastructure:** Docker, GitHub Actions, PM2, Ansible, Azure, health checks, deployment scripts  
-**AI workflows:** OCR/model pipelines, structured extraction, human review gates, deterministic post-processing
+I work mainly with Flutter and Dart, TypeScript, Python, and PostgreSQL.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/marwenbk/marwenbk/output/github-snake-dark.svg" alt="GitHub contribution trace" />
+  <img src="https://raw.githubusercontent.com/marwenbk/marwenbk/output/github-snake-dark.svg" alt="Animated GitHub contribution grid" />
 </p>
