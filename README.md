@@ -15,5 +15,8 @@ I’m a product and software engineer based in Florianópolis, Brazil. I work wi
 I work mainly with Flutter and Dart, TypeScript, Python, and PostgreSQL.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/marwenbk/marwenbk/output/github-snake-dark.svg" alt="Animated GitHub contribution grid" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/marwenbk/marwenbk/output/github-snake-dark.gif" />
+    <img src="https://raw.githubusercontent.com/marwenbk/marwenbk/output/github-snake.gif" alt="A snake moving through my GitHub contribution calendar" />
+  </picture>
 </p>
