@@ -1,22 +1,18 @@
 # Marwen Ben Khemis
 
-I’m a product and software engineer based in Florianópolis, Brazil. I work with the people who run an operation to decide what to build, then stay hands-on through implementation, rollout, and production support.
+**Product & software engineer · Florianópolis, Brazil**
+
+I build software for shops that need to keep selling offline and logistics teams that need to move customs cases from intake to review.
 
 [Portfolio](https://marwenbk.github.io/) · [LinkedIn](https://www.linkedin.com/in/marwenbk/) · [Email](mailto:marwanbk2000@gmail.com)
 
-## Selected work
+## Shipped products
 
-- **[caisse.tn](https://marwenbk.github.io/#caisse)** grew out of Makhbazti, the bakery ERP I founded. The Flutter point of sale works offline and the web back office helps shop owners manage products and sales. The platform has handled **20 million transactions**.
-- **[Karta](https://marwenbk.github.io/#karta)** is a customs operations platform. As Forward Deployed Engineer and later CTO, I mapped the business with the CEO and built workflows for document intake, operator review, and case processing. The platform processed **5,000+ cases** representing **USD 30 million in cumulative customs case value**.
-- **[Mizen](https://marwenbk.github.io/#mizen)** sends weights from existing shop scales directly into the sale.
-- **[Colinha](https://github.com/marwenbk/colinha)** builds Apple Wallet passes for everyday information on the phone. [Try it](https://colinha.xyz/en/)
-- **[Transimatique](https://marwenbk.github.io/#transimatique)** offers workflow consulting for transit and logistics teams in Côte d’Ivoire.
+- **[caisse.tn](https://marwenbk.github.io/#caisse-case)** · I grew a bakery ERP into an offline-first Flutter point of sale and web back office for Tunisian shops. The platform has handled **20 million transactions**.
+- **[Karta](https://marwenbk.github.io/#karta)** · As a Forward Deployed Engineer and later CTO, I built the document intake, review, and case-tracking workflows. Karta processed **5,000+ customs cases** representing **US$30 million** in cumulative case value.
+- **[Mizen](https://marwenbk.github.io/#mizen)** · Connects a shop’s existing scale to checkout so cashiers can sell by weight without retyping it.
 
-I work mainly with Flutter and Dart, TypeScript, Python, and PostgreSQL.
+## Public code
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/marwenbk/marwenbk/output/github-snake-dark.gif" />
-    <img src="https://raw.githubusercontent.com/marwenbk/marwenbk/output/github-snake.gif" alt="A snake moving through my GitHub contribution calendar" />
-  </picture>
-</p>
+- **[Colinha](https://github.com/marwenbk/colinha)** · Creates Apple Wallet passes for a CPF, Pix key, or address directly on your phone.
+- **[CoachGuard](https://github.com/marwenbk/coachguard)** · A Python demo that validates AI-generated training plans against explicit rules and requires human approval before publishing.
